@@ -1,0 +1,15 @@
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\bin\Debug\net8.0\AuthService2024047.Application.deps.json
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\bin\Debug\net8.0\AuthService2024047.Application.dll
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\bin\Debug\net8.0\AuthService2024047.Application.pdb
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\bin\Debug\net8.0\AuthService2024047.Domain.dll
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\bin\Debug\net8.0\AuthService2024047.Domain.pdb
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\AuthService2024047.Application.csproj.AssemblyReference.cache
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\AuthService2024047.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\AuthService2024047.Application.AssemblyInfoInputs.cache
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\AuthService2024047.Application.AssemblyInfo.cs
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\AuthService2024047.Application.csproj.CoreCompileInputs.cache
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\AuthServ.89A3E0D6.Up2Date
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\AuthService2024047.Application.dll
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\refint\AuthService2024047.Application.dll
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\AuthService2024047.Application.pdb
+C:\2024047\AuthService2024047\src\AuthService2024047.Application\obj\Debug\net8.0\ref\AuthService2024047.Application.dll
