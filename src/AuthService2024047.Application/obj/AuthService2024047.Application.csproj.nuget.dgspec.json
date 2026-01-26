@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Application\\AuthService2024047.Application.csproj": {}
+    "C:\\2024047\\AuthService\\src\\AuthService2024047.Application\\AuthService2024047.Application.csproj": {}
   },
   "projects": {
-    "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Application\\AuthService2024047.Application.csproj": {
+    "C:\\2024047\\AuthService\\src\\AuthService2024047.Application\\AuthService2024047.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Application\\AuthService2024047.Application.csproj",
+        "projectUniqueName": "C:\\2024047\\AuthService\\src\\AuthService2024047.Application\\AuthService2024047.Application.csproj",
         "projectName": "AuthService2024047.Application",
-        "projectPath": "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Application\\AuthService2024047.Application.csproj",
+        "projectPath": "C:\\2024047\\AuthService\\src\\AuthService2024047.Application\\AuthService2024047.Application.csproj",
         "packagesPath": "C:\\Users\\Informatica\\.nuget\\packages\\",
-        "outputPath": "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Application\\obj\\",
+        "outputPath": "C:\\2024047\\AuthService\\src\\AuthService2024047.Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Informatica\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -26,8 +26,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj": {
-                "projectPath": "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj"
+              "C:\\2024047\\AuthService\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj": {
+                "projectPath": "C:\\2024047\\AuthService\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj"
               }
             }
           }
@@ -47,6 +47,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Konscious.Security.Cryptography.Argon2": {
+              "target": "Package",
+              "version": "[1.3.1, )"
+            },
             "Microsoft.Extensions.Logging.Abstractions": {
               "target": "Package",
               "version": "[9.0.9, )"
@@ -68,18 +72,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.417/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj": {
+    "C:\\2024047\\AuthService\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj",
+        "projectUniqueName": "C:\\2024047\\AuthService\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj",
         "projectName": "AuthService2024047.Domain",
-        "projectPath": "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj",
+        "projectPath": "C:\\2024047\\AuthService\\src\\AuthService2024047.Domain\\AuthService2024047.Domain.csproj",
         "packagesPath": "C:\\Users\\Informatica\\.nuget\\packages\\",
-        "outputPath": "C:\\2024047\\AuthService2024047\\src\\AuthService2024047.Domain\\obj\\",
+        "outputPath": "C:\\2024047\\AuthService\\src\\AuthService2024047.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Informatica\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -126,7 +130,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.417/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
